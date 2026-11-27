@@ -1,0 +1,7 @@
+# Doom-generated
+/.local/
+*.elc
+*.eln
+
+# OS noise
+.DS_Store
